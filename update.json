@@ -1,7 +1,8 @@
 {
-  "versionCode": 272,
-  "versionName": "2.6.9",
-  "apkUrl": "https://github.com/seiferfan077-cmyk/sayofa-updates/releases/download/v2.6.9-272/SayofaAI-2.6.9-arm64-install-this.apk",
-  "sha256": "acbd6e18839408ea280834ac1c27927c7f75c7b9432e0c95dfd26ad0b50e4968",
-  "sizeBytes": 53548505
+  "versionCode": 273,
+  "versionName": "2.6.10",
+  "apkUrl": "https://github.com/seiferfan077-cmyk/sayofa-updates/releases/download/v2.6.10-273/SayofaAI-2.6.10-arm64-install-this.apk",
+  "sha256": "4b8ebbb9c0cb6e8a453803b217c818ffdcfc6061757b642a463f40a7173fba49",
+  "sizeBytes": 53549393,
+  "abi": "arm64-v8a"
 }
